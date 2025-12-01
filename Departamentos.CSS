@@ -1,0 +1,221 @@
+/* CONFIGURACIÓN GENERAL */
+
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #f4f6f8;
+  color: #333;
+  box-sizing: border-box;
+}
+
+/* Para que el footer baje */
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+/* EL CONTENIDO PRINCIPAL OCUPA TODO EL ESPACIO DISPONIBLE */
+main {
+  flex: 1; /* Empuja el footer hacia abajo */
+}
+
+/* 🔹 ENCABEZADO */
+
+header {
+  background-color: rgb(52, 115, 232);
+  color: white;
+  text-align: center;
+  padding: 30px 20px;
+}
+
+header .logo {
+  width: 200px;
+  height: auto;
+  display: block;
+  margin: 0 auto 10px;
+}
+
+header p {
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+/* 🔹 MENÚ DE NAVEGACIÓN */
+
+nav {
+  background-color: #004c97;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding: 0.7rem;
+  gap: 1rem;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  transition: background 0.3s;
+}
+
+nav a:hover,
+nav a.activo {
+  background-color: #0259af;
+}
+
+/* 🔹 SECCIÓN INTRO */
+
+.intro {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.intro h2 {
+  color: #003366;
+  font-size: 1.8em;
+}
+
+/* 🔹 SECCIÓN "CONÓCENOS" */
+
+.conocenos {
+  background-color: white;
+  padding: 50px 20px;
+  margin: 30px auto;
+  max-width: 900px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.conocenos h2 {
+  text-align: center;
+  color: #003366;
+}
+
+.conocenos .info {
+  text-align: justify;
+  margin-bottom: 30px;
+}
+
+/* Redes sociales */
+.redes {
+  text-align: center;
+}
+
+.redes a {
+  font-size: 1.5em;
+  margin: 0 10px;
+  color: white;
+  background-color: #003366;
+  padding: 10px 12px;
+  border-radius: 50%;
+  transition: 0.3s;
+}
+
+.redes a:hover {
+  background-color: #ffcc00;
+  color: #003366;
+}
+
+/* 🔹 DEPARTAMENTOS */
+
+#departamentos {
+  max-width: 1100px;
+  margin: 60px auto;
+  padding: 20px;
+}
+
+.departamento {
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  padding: 30px;
+  margin-bottom: 40px;
+  transition: all 0.3s ease;
+}
+
+.departamento:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+}
+
+/* Imagen de departamento */
+.departamento-imagen {
+  background-color: #f8fafc;
+  border: 3px solid #0055a5;
+  border-radius: 12px;
+  padding: 10px;
+  width: 320px;
+  height: 220px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.departamento-imagen img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* Información */
+.departamento-info {
+  flex: 1;
+  text-align: justify;
+}
+
+.departamento-info h3 {
+  color: #003366;
+  font-size: 1.5em;
+  border-bottom: 2px solid #0055a5;
+  padding-bottom: 5px;
+  margin-bottom: 15px;
+}
+
+.departamento-info p {
+  color: #333;
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
+.departamento-info ul {
+  list-style: disc;
+  margin-left: 25px;
+  color: #444;
+}
+
+/* 🔹 RESPONSIVO */
+@media (max-width: 900px) {
+  .departamento {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .departamento-imagen {
+    width: 100%;
+    height: auto;
+  }
+
+  .departamento-info {
+    text-align: left;
+  }
+}
+
+/* 🔹 FOOTER OCUPA TODO EL ANCHO Y SE PEGA ABAJO */
+
+footer {
+  width: 100%;
+  background-color: #003366;
+  color: white;
+  text-align: center;
+  padding: 25px 10px;
+  box-shadow: 0 -2px 8px rgba(0,0,0,0.2);
+  font-size: 0.95rem;
+}

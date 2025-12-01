@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fujikura | Solicitud de Empleo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+  <header>
+  <img src="logoF.png" alt="Logo Fujikura" class="logo">
+  <p>Innovación y calidad en cada conexión</p>
+</header>
+
+
+  <nav>
+    <a href="Index.html">Inicio</a>
+    <a href="Solicitud.html" class="activo">Solicitudes</a>
+    <a href="Departamentos.html">Departamentos</a>
+    <a href="Conocenos.html">Conócenos</a>
+  </nav>
+
+  <!-- 🔹 FORMULARIO DE EMPLEO CON IMAGEN -->
+  <section id="solicitud" class="solicitud-container">
+    <div class="imagen-lateral">
+      <img src="Reclutamiento.png" alt="Equipo de trabajo Fujikura">
+    </div>
+<script data-id="cmimg0ti00009js042mycukar" src="https://tinychat.ai/tinychat.js" async defer></script>
+    <div class="formulario">
+      <h2>Solicita tu empleo aquí</h2>
+
+      <form class="form_register" 
+           action="https://formspree.io/f/xzzobvkv"
+           method="post">
+        
+        <label for="nombre">Nombre completo:</label>
+        <input type="text" id="nombre" name="nombre" placeholder="Ingresa tu nombre completo" required>
+
+        <label for="correo">Correo electrónico:</label>
+        <input type="email" id="correo" name="correo" placeholder="correo@ejemplo.com" required>
+
+        <label for="telefono">Teléfono:</label>
+        <input type="tel" id="telefono" name="telefono" placeholder="Ej. 868-123-4567" required>
+
+        <label for="puesto">Puesto solicitado:</label>
+        <select id="puesto" name="puesto" required>
+          <option value="">Selecciona una opción</option>
+          <option value="Reclutadores">Reclutadores</option>
+          <option value="Corte">Corte</option>
+          <option value="Sistemas">Sistemas</option>
+          <option value="Producción">Producción</option>
+          <option value="Mantenimiento">Mantenimiento</option>
+          <option value="Almacenista">Almacenista</option>
+          <option value="Procesos">Procesos</option>
+          <option value="Calidad">Calidad</option>
+        </select>
+
+        <label for="cv">Currículum (PDF o Word):</label>
+        <input type="file" id="cv" name="cv" accept=".pdf,.doc,.docx" required>
+
+        <label for="mensaje">Mensaje o comentarios adicionales:</label>
+        <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe un mensaje..."></textarea>
+
+        <button type="submit">Enviar Solicitud
+        
+        </button>
+       
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Fujikura. Todos los derechos reservados.</p>
+  </footer>
+</body>
+</html>

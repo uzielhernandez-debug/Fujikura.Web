@@ -1,0 +1,239 @@
+/* ==== Estilos generales ==== */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f3f5f7;
+  color: #333;
+}
+
+/* 🔹 ENCABEZADO */
+header {
+  background-color: #004c97;
+  color: white;
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  letter-spacing: 2px;
+}
+
+header p {
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+/* 🔹 NAVEGACIÓN */
+nav {
+  background-color: #004c97;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding: 0.7rem;
+  gap: 1rem;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  transition: background 0.3s ease;
+}
+
+nav a:hover,
+nav a.activo {
+  background-color: #0073e6;
+}
+
+/* ==== Tarjetas / Recuadros ==== */
+.card {
+  background: white;
+  margin: 40px auto;
+  padding: 25px 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  width: 85%;
+  max-width: 900px;
+}
+
+/* ==== Sección Intro ==== */
+.intro h2 {
+  color: #003366;
+  margin-bottom: 15px;
+}
+
+.intro p {
+  line-height: 1.6;
+}
+
+/* ==== Sección Conócenos ==== */
+.conocenos h2 {
+  color: #003366;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.conocenos .info h3 {
+  margin-top: 20px;
+  color: #004080;
+}
+
+.conocenos p {
+  line-height: 1.6;
+  text-align: justify;
+}
+
+
+/* ==== Footer ==== */
+footer {
+  background-color: #003366;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  position: relative;
+  width: 100%;
+  bottom: 0;
+}
+
+/* ==== Redes sociales con íconos ==== */
+.redes {
+  margin-top: 40px;
+  text-align: center;
+}
+
+.redes h3 {
+  color: #003366;
+  margin-bottom: 20px;
+  font-size: 1.4em;
+}
+
+.iconos-redes {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.icono {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  width: 120px;
+  height: 130px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.icono img {
+  width: 50px;
+  height: 50px;
+  margin-bottom: 8px;
+}
+
+.icono p {
+  margin: 0;
+  color: #003366;
+  font-weight: 600;
+  font-size: 0.9em;
+}
+
+.icono:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.2);
+}
+
+header {
+  background-color:  rgb(52, 115, 232); /* Azul oscuro corporativo */
+  color: white;
+  text-align: center;
+  padding: 30px 20px;
+}
+
+header .logo {
+  width: 200px;           /* Ajusta el tamaño del logo */
+  height: auto;
+  display: block;
+  margin: 0 auto 10px;    /* Centra el logo y da espacio abajo */
+}
+
+header p {
+  font-size: 1.1em;
+  margin: 0;
+}
+
+.imagen-recuadro {
+  width: 100%;
+  max-width: 500px;        /* Ajusta el tamaño máximo */
+  margin: 30px auto;
+  background-color: #f8fafc;
+  border: 4px solid #0055a5; /* Azul Fujikura */
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.imagen-recuadro img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  object-fit: contain;
+}
+
+/* ===== DISEÑO EN DOS COLUMNAS ===== */
+.contenedor-flex {
+    display: flex;
+    width: 95%;
+    margin: 30px auto;
+    gap: 30px;
+}
+
+/* IZQUIERDA */
+.columna-izquierda {
+    flex: 1;
+}
+
+/* DERECHA */
+.columna-derecha {
+    flex: 2;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+/* RECUADRO DE LA IMAGEN */
+.imagen-recuadro {
+    width: 100%;
+    max-width: 480px;
+    background: #f8fafc;
+    border: 4px solid #0055a5;
+    border-radius: 12px;
+    padding: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.imagen-recuadro img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+/* RESPONSIVO */
+@media (max-width: 900px) {
+    .contenedor-flex {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+.imagen-recuadro {
+  float: right;
+  margin-top: 100px;
+}
